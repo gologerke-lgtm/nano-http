@@ -1,0 +1,12 @@
+{
+  "name": "nano-http",
+  "version": "1.0.0",
+  "description": "Zero-dependency http implementation in pure Node.js",
+  "main": "http.js",
+  "scripts": {
+    "test": "node http.test.js"
+  },
+  "keywords": ["nodejs", "zero-dependency", "http"],
+  "author": "gologerke-lgtm",
+  "license": "MIT"
+}
